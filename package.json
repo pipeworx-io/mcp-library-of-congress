@@ -1,0 +1,20 @@
+{
+  "name": "@pipeworx/mcp-library-of-congress",
+  "version": "0.1.0",
+  "description": "Library of Congress (loc.gov) MCP — the world's largest library.",
+  "type": "module",
+  "main": "src/index.ts",
+  "types": "src/index.ts",
+  "keywords": ["mcp", "mcp-server", "model-context-protocol", "pipeworx", "library-of-congress"],
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/pipeworx-io/mcp-library-of-congress"
+  },
+  "scripts": {
+    "typecheck": "tsc --noEmit"
+  },
+  "devDependencies": {
+    "typescript": "^5.7.0"
+  }
+}
